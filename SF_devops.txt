@@ -1,1 +1,2 @@
-Today we are going to git commands.
+Today we are going to git commands and pratical theory.
+
