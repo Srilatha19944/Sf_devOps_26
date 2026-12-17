@@ -12,4 +12,6 @@ public with sharing class Techzy {
         return 'Techzy Technologies';
     }
 }
-//sample apex class created by Srilatha jatoth.
+//Techzy consulting institude.
+
+//techzy institude.
