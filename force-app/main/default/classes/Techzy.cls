@@ -12,4 +12,4 @@ public with sharing class Techzy {
         return 'Techzy Technologies';
     }
 }
-//sample apex class created by Srilatha.
+//sample apex class created by Srilatha jatoth.
