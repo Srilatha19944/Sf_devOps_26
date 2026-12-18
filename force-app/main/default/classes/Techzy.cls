@@ -14,4 +14,4 @@ public with sharing class Techzy {
 }
 //Techzy consulting institude.
 
-We are performing cherry-pick command.
+//offline salesforce devops classes.
