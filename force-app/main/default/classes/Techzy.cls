@@ -14,4 +14,4 @@ public with sharing class Techzy {
 }
 //Techzy consulting institude.
 
-//offline salesforce devops classes.
+//salesforce devopd in git operation.
